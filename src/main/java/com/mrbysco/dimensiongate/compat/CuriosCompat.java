@@ -13,6 +13,7 @@ import java.util.List;
 public class CuriosCompat {
 	/**
 	 * Gets the Curios stacks from the given LivingEntity.
+	 *
 	 * @param livingEntity The LivingEntity to get the Curios stacks from.
 	 * @return An immutable list of ItemStacks representing the Curios stacks of the given LivingEntity.
 	 */
